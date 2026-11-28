@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T16:36:21.504381+00:00",
+  "updatedAt": "2026-11-28T15:14:38.283298+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -81,15 +81,6 @@
       "dateRange": "2027.01.07",
       "category": "concert",
       "url": "https://starto.jp/s/p/live/10578",
-      "source": "https://starto.jp/s/p/live?ct=concert"
-    },
-    {
-      "event": "2026.11.14 -",
-      "artist": "ATSUHIRO Live Third! ～Yellow Kiss 2026 by BBL～ 佐藤アツヒロ",
-      "venue": "",
-      "dateRange": "2026.11.28",
-      "category": "concert",
-      "url": "https://starto.jp/s/p/live/10569",
       "source": "https://starto.jp/s/p/live?ct=concert"
     },
     {
