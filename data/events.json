@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-11-28T15:14:38.283298+00:00",
+  "updatedAt": "2026-11-29T17:29:27.852293+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
+    {
+      "event": "2026.12.31 CONCERT COUNTDOWN CONCERT 2026-2027 STARTO to WORLD 司会：櫻井翔 NEWS Hey! Say! JUMP Kis-My-Ft2 中島健人 A.B.C-Z King & Prince SixTONES Snow Man なにわ男子 Travis Japan Aぇ! group ふぉ～ゆ～ KEY TO LIT",
+      "artist": "",
+      "venue": "",
+      "dateRange": "",
+      "category": "concert",
+      "url": "https://starto.jp/s/p/live/10631",
+      "source": "https://starto.jp/s/p/live?ct=concert"
+    },
     {
       "event": "CONCERT 1'MM AHEAD SixTONES",
       "artist": "",
@@ -54,15 +63,6 @@
       "dateRange": "2027.01.12",
       "category": "concert",
       "url": "https://starto.jp/s/p/live/10602",
-      "source": "https://starto.jp/s/p/live?ct=concert"
-    },
-    {
-      "event": "2026.12.31 -",
-      "artist": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
-      "venue": "",
-      "dateRange": "2027.01.01",
-      "category": "concert",
-      "url": "https://starto.jp/s/p/live/10596",
       "source": "https://starto.jp/s/p/live?ct=concert"
     },
     {
@@ -228,15 +228,6 @@
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
-      "event": "2026.11.29 STAGE アニマックス朗読劇「逆転裁判Re:1」 出演：宮田俊哉",
-      "artist": "",
-      "venue": "",
-      "dateRange": "",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10604",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
       "event": "2026.11.28 -",
       "artist": "Endless SHOCK Memories -CONTINUE- 構成・演出・主演 堂本光一 出演： 上田竜也 佐藤勝利 福田悠太 辰巳雄大 越岡裕貴 松崎祐介 寺西拓人 原嘉孝 室龍太 高田翔 野澤祐樹",
       "venue": "",
@@ -333,15 +324,6 @@
       "dateRange": "2026.12.25",
       "category": "event",
       "url": "https://starto.jp/s/p/live/10585",
-      "source": "https://starto.jp/s/p/live?ct=event"
-    },
-    {
-      "event": "2026.10.12 -",
-      "artist": "U.T.O.T.A.K.U YUTO NAKAJIMA ～Fan meeting 2026～ 中島裕翔",
-      "venue": "",
-      "dateRange": "2026.11.29",
-      "category": "event",
-      "url": "https://starto.jp/s/p/live/10561",
       "source": "https://starto.jp/s/p/live?ct=event"
     },
     {
