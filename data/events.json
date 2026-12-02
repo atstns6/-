@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-11-29T17:29:27.852293+00:00",
+  "updatedAt": "2026-12-02T14:57:32.552544+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
+    {
+      "event": "2027.02.20 -",
+      "artist": "1'MM AHEAD SixTONES",
+      "venue": "",
+      "dateRange": "2027.05.16",
+      "category": "concert",
+      "url": "https://starto.jp/s/p/live/10632",
+      "source": "https://starto.jp/s/p/live?ct=concert"
+    },
     {
       "event": "2026.12.31 CONCERT COUNTDOWN CONCERT 2026-2027 STARTO to WORLD 司会：櫻井翔 NEWS Hey! Say! JUMP Kis-My-Ft2 中島健人 A.B.C-Z King & Prince SixTONES Snow Man なにわ男子 Travis Japan Aぇ! group ふぉ～ゆ～ KEY TO LIT",
       "artist": "",
@@ -9,15 +18,6 @@
       "dateRange": "",
       "category": "concert",
       "url": "https://starto.jp/s/p/live/10631",
-      "source": "https://starto.jp/s/p/live?ct=concert"
-    },
-    {
-      "event": "CONCERT 1'MM AHEAD SixTONES",
-      "artist": "",
-      "venue": "",
-      "dateRange": "",
-      "category": "concert",
-      "url": "https://starto.jp/s/p/live/10627",
       "source": "https://starto.jp/s/p/live?ct=concert"
     },
     {
