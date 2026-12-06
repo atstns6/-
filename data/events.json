@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:57:32.552544+00:00",
+  "updatedAt": "2026-12-06T20:03:11.023252+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -183,15 +183,6 @@
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
-      "event": "2026.12.02 -",
-      "artist": "蒲田行進曲 出演：松本幸大",
-      "venue": "",
-      "dateRange": "2026.12.06",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10609",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
       "event": "2026.12.19 -",
       "artist": "READING HIGH noir『THANATOS～タナトス～』 出演：相葉雅紀",
       "venue": "",
@@ -216,15 +207,6 @@
       "dateRange": "2027.01.31",
       "category": "stage",
       "url": "https://starto.jp/s/p/live/10605",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
-      "event": "2026.12.06 STAGE 河合郁人の拍手歌祭 出演：河合郁人",
-      "artist": "",
-      "venue": "",
-      "dateRange": "",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10599",
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
@@ -264,15 +246,6 @@
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
-      "event": "2026.11.28 -",
-      "artist": "昭和歌謡劇「歌の銀座パラダイス♪」 出演：藤井直樹",
-      "venue": "",
-      "dateRange": "2026.12.06",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10574",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
       "event": "2026.11.06 -",
       "artist": "グレンギャリー・グレンロス ダブル主演：濵田崇裕",
       "venue": "",
@@ -288,15 +261,6 @@
       "dateRange": "2027.01.17",
       "category": "stage",
       "url": "https://starto.jp/s/p/live/10502",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
-      "event": "2026.11.06 -",
-      "artist": "ロックンロール 主演：小瀧望",
-      "venue": "",
-      "dateRange": "2026.12.06",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10554",
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
