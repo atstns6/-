@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:03:11.023252+00:00",
+  "updatedAt": "2026-12-07T12:52:25.580028+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -82,6 +82,15 @@
       "category": "concert",
       "url": "https://starto.jp/s/p/live/10578",
       "source": "https://starto.jp/s/p/live?ct=concert"
+    },
+    {
+      "event": "2027.02.12 -",
+      "artist": "Reading Echoes『THE GREAT GATSBY』― 彼が手に入れたすべては、たった一つの夢のためだった ― 主演：佐久間大介",
+      "venue": "",
+      "dateRange": "2027.02.14",
+      "category": "stage",
+      "url": "https://starto.jp/s/p/live/10636",
+      "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
       "event": "2027.03.26 -",
