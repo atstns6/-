@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:14:25.549740+00:00",
+  "updatedAt": "2026-12-11T23:01:51.192498+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -252,15 +252,6 @@
       "dateRange": "2026.12.27",
       "category": "stage",
       "url": "https://starto.jp/s/p/live/10582",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
-      "event": "2026.11.06 -",
-      "artist": "グレンギャリー・グレンロス ダブル主演：濵田崇裕",
-      "venue": "",
-      "dateRange": "2026.12.11",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10573",
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
