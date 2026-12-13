@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:01:51.192498+00:00",
+  "updatedAt": "2026-12-13T21:04:21.790474+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -144,24 +144,6 @@
       "dateRange": "2027.03.28",
       "category": "stage",
       "url": "https://starto.jp/s/p/live/10612",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
-      "event": "2026.12.09 -",
-      "artist": "縦型ショートカフェ ―大富豪に求婚された清掃員― 出演：佐藤アツヒロ",
-      "venue": "",
-      "dateRange": "2026.12.13",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10621",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
-      "event": "2026.12.04 -",
-      "artist": "ミュージカル「さよならソルシエ」 出演：長谷川純 冨岡健翔",
-      "venue": "",
-      "dateRange": "2026.12.13",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10614",
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
