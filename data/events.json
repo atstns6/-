@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:04:21.790474+00:00",
+  "updatedAt": "2026-12-14T13:08:33.493384+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "event": "2027.03.13 -",
-      "artist": "King & Prince LIVE TOUR 2027 King ＆ Prince",
+      "artist": "King & Prince LIVE TOUR 2027 FUSION King ＆ Prince",
       "venue": "",
       "dateRange": "2027.08.04",
       "category": "concert",
@@ -82,6 +82,15 @@
       "category": "concert",
       "url": "https://starto.jp/s/p/live/10578",
       "source": "https://starto.jp/s/p/live?ct=concert"
+    },
+    {
+      "event": "2027.03.09 -",
+      "artist": "ミュージカル『ヘブン・キャン・ウェイト』 主演：濵田崇裕",
+      "venue": "",
+      "dateRange": "2027.04.11",
+      "category": "stage",
+      "url": "https://starto.jp/s/p/live/10638",
+      "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
       "event": "2027.02.12 -",
