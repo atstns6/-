@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:08:33.493384+00:00",
+  "updatedAt": "2026-12-20T17:00:10.569332+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -180,15 +180,6 @@
       "dateRange": "2026.12.27",
       "category": "stage",
       "url": "https://starto.jp/s/p/live/10610",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
-      "event": "2026.12.19 -",
-      "artist": "READING HIGH noir『THANATOS～タナトス～』 出演：相葉雅紀",
-      "venue": "",
-      "dateRange": "2026.12.20",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10607",
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
