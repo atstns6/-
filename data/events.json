@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:00:10.569332+00:00",
+  "updatedAt": "2026-12-20T21:15:32.894012+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -82,6 +82,15 @@
       "category": "concert",
       "url": "https://starto.jp/s/p/live/10578",
       "source": "https://starto.jp/s/p/live?ct=concert"
+    },
+    {
+      "event": "2027.03.27 -",
+      "artist": "ミュージカル『THE LOVERS』 主演：神山智洋",
+      "venue": "",
+      "dateRange": "2027.04.29",
+      "category": "stage",
+      "url": "https://starto.jp/s/p/live/10640",
+      "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
       "event": "2027.03.09 -",
