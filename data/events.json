@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-20T21:15:32.894012+00:00",
+  "updatedAt": "2026-12-21T14:35:50.456773+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
+    {
+      "event": "2027.02.26 -",
+      "artist": "Aぇ! group LIVE TOUR 2027 ENJOYN Aぇ! group",
+      "venue": "",
+      "dateRange": "2027.06.06",
+      "category": "concert",
+      "url": "https://starto.jp/s/p/live/10642",
+      "source": "https://starto.jp/s/p/live?ct=concert"
+    },
     {
       "event": "2027.02.20 -",
       "artist": "1'MM AHEAD SixTONES",
