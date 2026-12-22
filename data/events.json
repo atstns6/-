@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:35:50.456773+00:00",
+  "updatedAt": "2026-12-22T20:43:17.261309+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -261,15 +261,6 @@
       "dateRange": "2027.01.17",
       "category": "stage",
       "url": "https://starto.jp/s/p/live/10502",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
-      "event": "2026.09.11 -",
-      "artist": "朗読会『葉葉葉』-裸足であがる- 作・演出・出演：戸塚祥太",
-      "venue": "",
-      "dateRange": "2026.12.22",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10525",
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
