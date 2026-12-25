@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:59:25.255585+00:00",
+  "updatedAt": "2026-12-25T18:30:00.496868+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -288,15 +288,6 @@
       "dateRange": "",
       "category": "event",
       "url": "https://starto.jp/s/p/live/10597",
-      "source": "https://starto.jp/s/p/live?ct=event"
-    },
-    {
-      "event": "2026.12.08 -",
-      "artist": "CHOI集会 〜ごちそうさま〜 全国!? Zeppツアー in クリスマス 2026 小山慶一郎",
-      "venue": "",
-      "dateRange": "2026.12.25",
-      "category": "event",
-      "url": "https://starto.jp/s/p/live/10585",
       "source": "https://starto.jp/s/p/live?ct=event"
     },
     {
