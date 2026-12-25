@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-22T20:43:17.261309+00:00",
+  "updatedAt": "2026-12-25T09:59:25.255585+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
+    {
+      "event": "2027.04.01 -",
+      "artist": "\"THE KENTY\" LIVE TOUR 2027 -SUPER DIAMOND- 中島健人",
+      "venue": "",
+      "dateRange": "2027.09.05",
+      "category": "concert",
+      "url": "https://starto.jp/s/p/live/10644",
+      "source": "https://starto.jp/s/p/live?ct=concert"
+    },
     {
       "event": "2027.02.26 -",
       "artist": "Aぇ! group LIVE TOUR 2027 ENJOYN Aぇ! group",
@@ -99,6 +108,15 @@
       "dateRange": "2027.04.29",
       "category": "stage",
       "url": "https://starto.jp/s/p/live/10640",
+      "source": "https://starto.jp/s/p/live?ct=stage"
+    },
+    {
+      "event": "2027.04.16 -",
+      "artist": "『波と暮らして』『ラストパイ』 出演：藤井直樹",
+      "venue": "",
+      "dateRange": "2027.04.25",
+      "category": "stage",
+      "url": "https://starto.jp/s/p/live/10639",
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
