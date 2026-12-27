@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:30:00.496868+00:00",
+  "updatedAt": "2026-12-27T19:28:55.489313+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -210,15 +210,6 @@
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
-      "event": "2026.12.23 -",
-      "artist": "Reading Act『スクルージと呼ばれた男2026』 出演：松本幸大",
-      "venue": "",
-      "dateRange": "2026.12.27",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10610",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
       "event": "2027.02.04 -",
       "artist": "銀行強盗！間違えた!? 主演：戸塚祥太",
       "venue": "",
@@ -264,15 +255,6 @@
       "source": "https://starto.jp/s/p/live?ct=stage"
     },
     {
-      "event": "2026.12.23 -",
-      "artist": "音楽劇『歌え！センシマン！』 主演：室龍太",
-      "venue": "",
-      "dateRange": "2026.12.27",
-      "category": "stage",
-      "url": "https://starto.jp/s/p/live/10582",
-      "source": "https://starto.jp/s/p/live?ct=stage"
-    },
-    {
       "event": "2027.01.15 -",
       "artist": "黒蜥蜴 出演：野澤祐樹",
       "venue": "",
@@ -288,15 +270,6 @@
       "dateRange": "",
       "category": "event",
       "url": "https://starto.jp/s/p/live/10597",
-      "source": "https://starto.jp/s/p/live?ct=event"
-    },
-    {
-      "event": "2026.06.17 -",
-      "artist": "SixTONES STock SixTONES",
-      "venue": "",
-      "dateRange": "2026.12.27",
-      "category": "event",
-      "url": "https://starto.jp/s/p/live/10532",
       "source": "https://starto.jp/s/p/live?ct=event"
     }
   ]
