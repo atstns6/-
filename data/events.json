@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:28:55.489313+00:00",
+  "updatedAt": "2026-12-28T10:58:50.677983+00:00",
   "source": "https://starto.jp/s/p/live",
   "events": [
     {
@@ -262,6 +262,15 @@
       "category": "stage",
       "url": "https://starto.jp/s/p/live/10502",
       "source": "https://starto.jp/s/p/live?ct=stage"
+    },
+    {
+      "event": "2027.03.30 -",
+      "artist": "TWiiNE Greeting Event「ViViD」 TWiiNE",
+      "venue": "",
+      "dateRange": "2027.03.31",
+      "category": "event",
+      "url": "https://starto.jp/s/p/live/10643",
+      "source": "https://starto.jp/s/p/live?ct=event"
     },
     {
       "event": "2027.03.12 EVENT BREAKERZ LIVE 2027 -VS- A.B.C-Z",
